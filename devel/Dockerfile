@@ -29,6 +29,7 @@ RUN apt-get update && \
         ninja-build \
         tini \
         net-tools \
+        test \
     && rm -rf /var/lib/apt/lists/* \
     && c_rehash # needed for armv7 CA certs to work
 
